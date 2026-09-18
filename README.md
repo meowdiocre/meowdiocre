@@ -24,6 +24,6 @@ These are experimental projects. Each repository documents its scope and known l
 
 - [VMware PDB symbol resolver](https://github.com/hzqst/VmwareHardenedLoader/pull/79) · merged August 2026.
 - [Hyprland split-mode compatibility fix](https://github.com/koeqaife/hyprland-material-you/pull/221) · merged March 2026.
-- [Waynergy timeout fix](https://github.com/r-c-f/waynergy/pull/118) · submitted September 2026; awaiting review.
+- [Waynergy timeout fix](https://github.com/r-c-f/waynergy/pull/118) · merged September 2026.
 
 [Writing](https://meowdiocre.net) · [Website source](https://github.com/meowdiocre/Web)
