@@ -8,6 +8,8 @@ I enjoy using technology beyond how it was intended.
 - [JohnSmith](https://github.com/meowdiocre/JohnSmith) · 2026 · Windows x64 research hypervisor with Intel VT-x/EPT and AMD SVM/NPT backends. [johnsmithctl](https://github.com/meowdiocre/johnsmithctl) is the companion control client.
 - [vmw](https://github.com/meowdiocre/vmw) · 2026 · KVM/Windows lab automation with kernel, QEMU, and firmware patches. Based on AutoVirt; currently tested on AMD hosts.
 - [HvD](https://github.com/meowdiocre/HvD) · 2026 · User-mode and kernel measurements for studying hypervisor behavior on Windows.
+- Hypervisor Based Rootkit · 2026 · Private Project
+- BootKit Hyper-V Hijack Framework · 2026 · Private Project
 
 These are experimental projects. Each repository documents its scope and known limits.
 
