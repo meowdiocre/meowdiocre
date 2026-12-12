@@ -4,6 +4,19 @@
 
 Windows 与 Linux 内核、Hypervisor 和各种底层机制。
 
+<table>
+  <tr>
+    <td>
+      <a href="https://www.youtube.com/watch?v=sWcLccMuCA8">
+        <img src="https://thumb.wikimedia.org/wikipedia/en/thumb/8/82/Selected_Ambient_Works_85-92.png/250px-Selected_Ambient_Works_85-92.png" width="72" alt="Selected Ambient Works 85-92" />
+      </a>
+    </td>
+    <td>
+      <b><a href="https://www.youtube.com/watch?v=ToV6Ke0Q_ew">em2500 M253X</a></b><br />
+    </td>
+  </tr>
+</table>
+
 ## 当前研究
 
 - [JohnSmith](https://github.com/meowdiocre/JohnSmith) · 2026 · Windows x64 研究型 Hypervisor，包含 Intel VT-x/EPT 和 AMD SVM/NPT 后端。配套控制端见 [johnsmithctl](https://github.com/meowdiocre/johnsmithctl)。
