@@ -1,26 +1,28 @@
 # meowdiocre
 
-Windows & Linux internals, hypervisors, and everything under the hood.
+<img align="right" width="190" alt="konata-as-yuki-nagato" src="https://github.com/user-attachments/assets/71b5106c-3e53-4c19-9d56-09f389e789a6" />
 
-## Current research
+Windows 与 Linux 内核、Hypervisor 和各种底层机制。
 
-- [JohnSmith](https://github.com/meowdiocre/JohnSmith) · 2026 · Windows x64 research hypervisor with Intel VT-x/EPT and AMD SVM/NPT backends. [johnsmithctl](https://github.com/meowdiocre/johnsmithctl) is the companion control client.
-- [vmw](https://github.com/meowdiocre/vmw) · 2026 · KVM/Windows lab automation with kernel, QEMU, and firmware patches. Based on AutoVirt; currently tested on AMD hosts.
-- [HvD](https://github.com/meowdiocre/HvD) · 2026 · User-mode and kernel measurements for studying hypervisor behavior on Windows.
-- Hypervisor Based Rootkit · 2026 · Private Project
-- BootKit Hyper-V Hijack Framework · 2026 · Private Project
+## 当前研究
 
-These are experimental projects. Each repository documents its scope and known limits.
+- [JohnSmith](https://github.com/meowdiocre/JohnSmith) · 2026 · Windows x64 研究型 Hypervisor，包含 Intel VT-x/EPT 和 AMD SVM/NPT 后端。配套控制端见 [johnsmithctl](https://github.com/meowdiocre/johnsmithctl)。
+- [vmw](https://github.com/meowdiocre/vmw) · 2026 · KVM/Windows 实验环境自动化工具，包含内核、QEMU 和固件补丁。基于 AutoVirt，目前已在 AMD 宿主机上测试。
+- [HvD](https://github.com/meowdiocre/HvD) · 2026 · 用户态和内核态测量工具，用于研究 Windows 下的 Hypervisor 行为。
+- 基于 Hypervisor 的 Rootkit · 2026 · 私有项目
+- BootKit Hyper-V 劫持框架 · 2026 · 私有项目
 
-## Tools and experiments
+这些都属于实验性质的项目，各仓库文档里说明了具体范围和已知限制。
 
-- [UpdatedDriverPackScan](https://github.com/meowdiocre/UpdatedDriverPackScan) · 2026 · Python scanner for Windows driver PE sections and signature status.
-- [ss-overlay-hook](https://github.com/meowdiocre/ss-overlay-hook) · 2026 · Direct3D 11 / ImGui rendering through the SteelSeries overlay window.
-- [AntiAntiDebuggerExpert](https://github.com/meowdiocre/AntiAntiDebuggerExpert) · 2026, archived · x64dbg plugin experimenting with Unicorn emulation around anti-debug checks.
-- [devirtz-kernel](https://github.com/meowdiocre/devirtz-kernel) · 2026 · Linux KVM/AMD SVM research snapshot, with documented changes from the imported kernel tree.
+## 工具与实验
 
-## Upstream contributions
+- [UpdatedDriverPackScan](https://github.com/meowdiocre/UpdatedDriverPackScan) · 2026 · 用于扫描 Windows 驱动 PE 节区和签名状态的 Python 工具。
+- [ss-overlay-hook](https://github.com/meowdiocre/ss-overlay-hook) · 2026 · 通过 SteelSeries 覆盖层窗口进行 Direct3D 11 / ImGui 渲染。
+- [AntiAntiDebuggerExpert](https://github.com/meowdiocre/AntiAntiDebuggerExpert) · 2026，已归档 · x64dbg 插件，尝试用 Unicorn 模拟执行来处理反调试检测。
+- [devirtz-kernel](https://github.com/meowdiocre/devirtz-kernel) · 2026 · Linux KVM/AMD SVM 研究快照，附带相对于原内核代码树的修改记录。
 
-- [VMware PDB symbol resolver](https://github.com/hzqst/VmwareHardenedLoader/pull/79) · merged August 2026.
-- [Hyprland split-mode compatibility fix](https://github.com/koeqaife/hyprland-material-you/pull/221) · merged March 2026.
-- [Waynergy timeout fix](https://github.com/r-c-f/waynergy/pull/118) · merged September 2026.
+## 上游贡献
+
+- [VMware PDB 符号解析](https://github.com/hzqst/VmwareHardenedLoader/pull/79) · 2026 年 8 月合入。
+- [Hyprland 分屏模式兼容性修复](https://github.com/koeqaife/hyprland-material-you/pull/221) · 2026 年 3 月合入。
+- [Waynergy 超时问题修复](https://github.com/r-c-f/waynergy/pull/118) · 2026 年 9 月合入。
